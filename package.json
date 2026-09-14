@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-ubseuk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "UBSE Ramnagar provides Class X & XII 2018 mark sheets, certificates, and migration certificates.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-ubseuk",
